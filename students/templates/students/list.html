@@ -5,10 +5,14 @@
 </head>
 <body>
     <h1>Liste des étudiants</h1>
+    <form method="get">
+    <input type="text" name="q" value="{{ q }}" placeholder="Rechercher un étudiant...">
+    <button type="submit">Rechercher</button>
+</form>
 
     <ul>
     {% for student in students %}
-        <li>{{ student.prenom }} {{ student.nom }} - {{ student.classe }}</li>
+        <li><a href="/students/{{ student.id }}/">{{ student.first_name }} {{ student.last_name }}</a> - {{ student.classe }}</li>
     {% endfor %}
     </ul>
 
