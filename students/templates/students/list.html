@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Liste des étudiants</title>
+</head>
+<body>
+    <h1>Liste des étudiants</h1>
+
+    <ul>
+    {% for student in students %}
+        <li>{{ student.prenom }} {{ student.nom }} - {{ student.classe }}</li>
+    {% endfor %}
+    </ul>
+
+    <a href="/">Retour à l'accueil</a>
+</body>
+</html>
