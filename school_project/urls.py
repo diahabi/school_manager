@@ -16,12 +16,14 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from students.views import (
+from students.views import
+from students.views import courses_list(
     home,
     students_list,
     students_detail,
     teacher_list,
     about,
+    courses_list,
 )
 
 urlpatterns = [
@@ -32,4 +34,5 @@ urlpatterns = [
     path('students/<int:id>/', students_detail, name='student_detail'),
     path('teachers/', teacher_list, name='teacher_list'),
     path('about/', about, name='about'),
+    path('courses/', courses_list, name='courses_list'),
 ]
